@@ -1,0 +1,31 @@
+@page
+@{
+    ViewData["Title"] = "Home";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Simple ASP.NET Page</title>
+    <style>
+        body { font-family: Arial, Helvetica, sans-serif; margin: 40px; }
+        header { margin-bottom: 20px; }
+        .card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; max-width: 600px; }
+        .btn { display: inline-block; padding: 8px 12px; border-radius: 6px; text-decoration: none; background: #0078D7; color: white; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Simple ASP.NET Web Page</h1>
+        <p>A tiny starter page using ASP.NET Core (Razor Pages).</p>
+    </header>
+
+    <section class="card">
+        <h2>Welcome!</h2>
+        <p>This is a minimal Razor Page.</p>
+        <a class="btn" href="/About">About</a>
+    </section>
+</body>
+</html>
